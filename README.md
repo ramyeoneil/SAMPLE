@@ -48,11 +48,11 @@ The webpage includes three tabs for each of the respective operations.
 | PS Q5 Reverse | `-24.25` | `1100 0001 1100 0010 0000 0000 0000 0000` | Exact bit representation |
 | Edge Magnitudes | `[0.25, 0.125, 4, 8, 16]` | Matches Float32 Array buffer value | Round-trips fractional powers of 2 |
 
-#### Special Case: Positive Overflow → +Infinity
+#### Special Case: Positive Overflow - +Infinity
 
 An input too large for single precision (`9.99…e46`) saturates to `+Infinity`: sign `0`, exponent field all ones (E = 255), mantissa all zeros.
 
-![Decimal to IEEE 754 conversion of a value that overflows to positive infinity, showing 0x7F800000](docs/images/conversion-positive-infinity.png)
+![Decimal to IEEE 754 conversion of a value that overflows to positive infinity, showing 0x7F800000](screenshots/Conversion_PositiveInfinityHandling.png)
 
 #### Special Case: Negative Overflow → −Infinity
 
